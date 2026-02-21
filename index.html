@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Gradient Landing Page</title>
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-family:Arial;
+    background:linear-gradient(-45deg,#ff6ec4,#7873f5,#4facfe,#43e97b);
+    background-size:400% 400%;
+    animation:gradient 10s ease infinite;
+}
+
+@keyframes gradient{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+.card{
+    background:rgba(255,255,255,0.2);
+    backdrop-filter:blur(10px);
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    color:white;
+}
+
+button{
+    padding:10px 20px;
+    border:none;
+    border-radius:30px;
+    background:white;
+    color:#333;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:black;
+    color:white;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+    <h1>Welcome 🌈</h1>
+    <p>Beautiful CSS Animated Website</p>
+    <button>Explore</button>
+</div>
+
+</body>
+</html>
